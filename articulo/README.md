@@ -7,16 +7,17 @@ Maybelline M. Rosario Rodríguez · SOCI 4186-002, Universidad de Puerto Rico, R
 ## Datos
 - **Fuente:** Material suplementario de Kracht et al. (2026), correspondiente al artículo *Accessibility and Exchange in Boriquén: Compositional Study of Ceramics in Pre-colonial Puerto Rico*. Disponible en https://doi.org/10.1080/15564894.2025.2511113.
 - **Unidad de análisis y número de casos:** Doce sitios arqueológicos de Puerto Rico, con un total de 328 registros cerámicos.
-- **Qué está en este repositorio:** Código de limpieza y análisis, gráficas, presentación y artículo final. El inventario original puede obtenerse mediante el material suplementario de la publicación. No se redistribuye el archivo original mientras se verifican sus condiciones de reutilización.
+- **Qué está en este repositorio:** El inventario original Inventory_and_Site_Info.xlsx se encuentra en la carpeta datos, junto con la información sobre su procedencia. También se incluye el código de análisis, las gráficas, la presentación y el artículo final.
 
 ## Cómo reproducir el análisis:
-1. Descargue el repositorio mediante Code → Download ZIP y descomprima los archivos.
-2. Obtenga el archivo Inventory_and_Site_Info.xlsx del material suplementario de Kracht et al. (2026) y colóquelo dentro de la carpeta articulo.
-3. Abra RStudio e instale los paquetes necesarios: `install.packages(c("tidyverse", "readxl", "stringr"))`.
-4. Establezca la carpeta articulo como directorio de trabajo.
-5. Abra el archivo `codigo/01_analisis.R` y ejecute el código completo mediante Source.
-6. Abra `articulo/articulo_investigacion.qmd` y utilice Render para generar el artículo. Se requiere Quarto y una instalación de LaTeX para generar el PDF.
 
+1. Descargue el repositorio mediante Code → Download ZIP y descomprima los archivos.
+2. Abra RStudio e instale los paquetes necesarios: `install.packages(c("tidyverse", "readxl", "stringr"))`.
+3. Abra el archivo `codigo/01_analisis.R`.
+4. Establezca la carpeta codigo como directorio de trabajo mediante Session → Set Working Directory → To Source File Location.
+5. Ejecute el código completo mediante Source.
+6. Abra `articulo/articulo_investigacion.qmd` y presione Render para generar el artículo. Para generar el PDF se requiere Quarto y LaTeX.
+   
 ## Hallazgos
 - Hacienda Grande y Toita presentaron la mayor diversidad de estilos cerámicos documentados, con cinco estilos diferentes cada uno. Borinquén, Esperanza y Sardinero presentaron un solo estilo.
 - De los 328 registros analizados, 247 (75.3 %) contaban con una clasificación estilística definida y 81 (24.7 %) permanecieron sin clasificar.
