@@ -2,7 +2,7 @@ library(tidyverse)
 library(readxl)
 library(stringr)
 
-datos <- read_excel("Inventory_and_Site_Info.xlsx")
+datos <- read_excel("../datos/Inventory_and_Site_Info.xlsx")
 
 datos <- datos %>%
   mutate(
