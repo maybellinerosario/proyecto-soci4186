@@ -1,0 +1,330 @@
+---
+title: "Diversidad de estilos cerámicos en los sitios arqueológicos de Puerto Rico"
+subtitle: "SOCI 4186 — Artículo Final de Investigación"
+author:
+  # La nota al pie (\thanks) coloca la afiliación al calce de la primera página,
+  # como en las revistas arbitradas. Cambien el nombre y el texto entre llaves.
+  - name: 'Maybelline M. Rosario Rodríguez`\thanks{Departamento de Sociología y Antropología, Facultad de Ciencias Sociales, Universidad de Puerto Rico - Río Piedras. Correo: maybellinerosario@upr.edu}`{=latex}'
+date: today
+date-format: long
+lang: es
+abstract: |
+  La cerámica es una fuente de información importante para entender las sociedades precoloniales de Puerto Rico, sus prácticas culturales y sus procesos de interacción. Esta investigación examina cómo varía la diversidad de estilos cerámicos entre doce sitios arqueológicos de Puerto Rico. Se utilizó un enfoque cuantitativo, descriptivo y exploratorio, basado en el análisis secundario de 328 registros cerámicos. La unidad de análisis fue el sitio arqueológico y la diversidad se definió como la cantidad de estilos cerámicos diferentes identificados en cada sitio. De los registros examinados, 247 pudieron clasificarse y 81 quedaron sin clasificación. Los resultados mostraron una variación de entre uno y cinco estilos por sitio, con un promedio de 2.92. Hacienda Grande y Toita presentaron la mayor diversidad de estilos, mientras que Borinquén, Esperanza y Sardinero registraron la menor. Estos resultados permiten identificar diferencias en la diversidad cerámica entre los sitios estudiados. Sin embargo, las diferencias en la cantidad de registros disponibles y las limitaciones de clasificación deben considerarse al interpretar los resultados. Esta investigación es un ejemplo de la importancia de las herramientas cuantitativas para comparar y comprender la variabilidad del registro arqueológico cerámico de Puerto Rico.
+keywords: [cerámica precolonial, diversidad de estilos cerámicos, arqueología de Puerto Rico]
+link-citations: true
+format:
+  html:
+    toc: true
+    toc-title: "Índice"
+    toc-depth: 3
+    theme: united
+    css: uprrp-theme.css
+    embed-resources: true
+    number-sections: true
+    code-fold: true
+    linkcolor: "#e70033"
+    citecolor: "#e70033"
+    urlcolor: "#e70033"
+  pdf:
+    pdf-engine: pdflatex
+    documentclass: article
+    fontsize: 11pt
+    geometry:
+      - top=1in
+      - right=1in
+      - left=1in
+      - bottom=1in
+    linestretch: 1.3
+    colorlinks: true
+    number-sections: true
+    linkcolor: uprrp
+    citecolor: uprrp
+    urlcolor: uprrp
+    include-in-header:
+      text: |
+        \usepackage[T1]{fontenc}
+        \usepackage[utf8]{inputenc}
+        \usepackage[sfdefault]{FiraSans}
+        \usepackage{booktabs}
+        \usepackage{microtype}
+        \usepackage{xcolor}
+        \definecolor{uprrp}{HTML}{E70033}
+        \usepackage{sectsty}
+        \allsectionsfont{\color{uprrp}}
+        \usepackage{varioref}
+        \AtBeginDocument{\let\oldref\ref\renewcommand{\ref}[1]{\oldref{#1} \vpageref{#1}}}
+        \usepackage[most]{tcolorbox}
+        \renewenvironment{abstract}{%
+          \par\medskip\begin{tcolorbox}[breakable,colback=uprrp!4,colframe=uprrp,%
+            coltitle=white,title=Resumen,fonttitle=\bfseries,boxrule=0.8pt,arc=2pt,%
+            left=6pt,right=6pt,top=6pt,bottom=6pt]}%
+          {\end{tcolorbox}\medskip}
+        \AtBeginDocument{\renewcommand{\tablename}{Tabla}}
+bibliography: Referencias.bib
+csl: apa-clacso.csl
+---
+
+::: {.content-visible when-format="pdf"}
+**Palabras clave:** cerámica precolonial, diversidad de estilos cerámicos, arqueología de Puerto Rico
+:::
+
+# Introducción
+
+El estudio de materiales cerámicos nos permite entender las formas de vida, las prácticas culturales y las relaciones entre las sociedades que habitaron el Caribe durante el período precolonial. A través de sus características estilísticas, decorativas y tecnológicas, es posible examinar diferentes aspectos de estas sociedades y sus procesos de transformación. En Puerto Rico, las clasificaciones cerámicas han sido clave para la interpretación de registros arqueológicos y para establecer secuencias cronológicas.
+Tradicionalmente, los estilos cerámicos se han utilizado para identificar diferencias entre conjuntos arqueológicos. Sin embargo, estas categorías no necesariamente representan grupos culturales independientes, ya que pueden estar relacionadas con distintos procesos históricos y sociales [@GutierrezRodriguez2009]. Aunque las investigaciones anteriores han examinado aspectos como la clasificación, la cronología, la producción y el intercambio de cerámica, no se han enfocado específicamente en comparar la cantidad de estilos documentados entre sitios arqueológicos.
+A partir de todo esto, surge la siguiente pregunta de investigación: **¿Cómo varía la diversidad de estilos cerámicos entre los sitios arqueológicos de Puerto Rico? ** El objetivo principal de esta investigación es identificar y comparar la cantidad de estilos cerámicos diferentes documentados en doce sitios arqueológicos mediante un análisis cuantitativo descriptivo.
+Para responder esta pregunta, utilicé el inventario cerámico publicado por @Kracht2026, considerando el sitio arqueológico como unidad de análisis. En esta investigación, la diversidad se define como la cantidad de estilos cerámicos diferentes identificados en cada sitio, sin asumir que todos estuvieron presentes durante el mismo período. Este análisis busca identificar patrones y diferencias en el registro arqueológico, tomando en consideración las limitaciones de los datos disponibles.
+Este artículo se organiza en seis secciones. Luego de la introducción, estaré presentando el marco teórico y la revisión de literatura, seguido de la metodología utilizada. Posteriormente, expondré los resultados, y discutiré sus implicaciones en la arqueología de Puerto Rico y por último se presentarán las conclusiones de la investigación.
+
+# Marco teórico
+
+Esta investigación parte de un enfoque arqueológico que considera la cerámica como parte de la cultura material de las sociedades precoloniales. El estudio de sus características estilísticas permite identificar semejanzas y diferencias entre cada artefacto, así como examinar posibles procesos de interacción y transformación cultural. Sin embargo, los estilos cerámicos no deben interpretarse necesariamente como representaciones de grupos culturales específicos. Los conceptos principales que utilice para esta investigación son el estilo cerámico, la diversidad estilística y el sitio arqueológico. El estilo cerámico se entiende como una categoría utilizada para clasificar materiales que comparten determinadas características. Por otro lado, la diversidad estilística se define como la cantidad de estilos cerámicos diferentes documentados en cada sitio, mientras que el sitio arqueológico constituye la unidad de análisis de esta investigación.
+
+A partir de estos conceptos, se busca comprender cómo varía la diversidad de estilos cerámicos entre los sitios arqueológicos de Puerto Rico, reconociendo que las diferencias observadas pueden estar relacionadas tanto con procesos históricos y culturales como con las condiciones de recuperación y documentación de los materiales. Para desarrollar este marco teórico, se examinarán dos corrientes de literatura. La primera aborda las clasificaciones cerámicas, la cronología y los procesos de interacción cultural en el Caribe precolonial. La segunda se concentra en las aportaciones de los métodos cuantitativos al estudio del registro arqueológico y su utilidad para comparar la diversidad de estilos cerámicos entre sitios.
+
+## Revisión de literatura A
+
+La cerámica es sumamente importante para comprender las sociedades precoloniales de Puerto Rico, ya que nos permite estudiar sus prácticas culturales, las formas de producción y las relaciones entre comunidades. Los estilos cerámicos que se han podido identificar en diferentes sitios arqueológicos también nos pueden brindar información sobre los materiales utilizados por estas sociedades a través del tiempo. Para esta investigación es importante comparar los estilos cerámicos considerando cómo fueron clasificados, documentados e interpretados por investigadores anteriores. Esta revisión de literatura examina la clasificación de la cerámica, la distribución de materiales y la cronología, con el propósito de establecer una base para comparar la diversidad registrada entre sitios arqueológicos.
+
+El debate principal que orienta esta revisión gira en torno a cómo deben interpretarse los estilos cerámicos dentro del registro arqueológico. Mientras algunos enfoques han utilizado su distribución espacial y temporal para explicar movimientos poblacionales y establecer secuencias culturales, otras investigaciones cuestionan la asociación directa entre los estilos cerámicos y las identidades culturales. Estas perspectivas permiten examinar tanto la utilidad como las limitaciones de las clasificaciones estilísticas para comprender las sociedades precoloniales de Puerto Rico.
+
+El fundamento teórico de esta investigación parte de los planteamientos de @GutierrezRodriguez2009 sobre la categoría de estilo dentro de la arqueología puertorriqueña. Para propósitos de este estudio, un estilo cerámico se entiende como una categoría utilizada para agrupar materiales que comparten determinadas características formales y decorativas. Los autores cuestionan las dificultades que pueden surgir cuando estas categorías se utilizan de manera demasiado rígida. Sus aportaciones reconocen que los estilos cerámicos son herramientas de clasificación arqueológica, pero no necesariamente representan culturas o grupos sociales diferentes.
+
+Un aspecto importante de este planteamiento es que los criterios utilizados para clasificar los materiales pueden influir directamente en la cantidad de estilos identificados. Por ejemplo, dos investigadores podrían utilizar criterios distintos para clasificar un mismo conjunto de materiales cerámicos y obtener resultados diferentes. De igual forma, las categorías estilísticas pueden modificarse a medida que se desarrollan nuevas investigaciones o se revisan materiales estudiados anteriormente. Por consiguiente, las diferencias observadas entre sitios pueden reflejar tanto las características de los materiales como las decisiones tomadas durante su clasificación.
+
+Esta perspectiva constituye el eje teórico de mi investigación, puesto que la comparación entre sitios arqueológicos depende de las categorías estilísticas documentadas en el inventario utilizado. Si determinados materiales no cuentan con una clasificación definida o fueron identificados mediante criterios diferentes, la cantidad de estilos documentados podría no representar toda la diversidad existente en el sitio. Por esta razón, la investigación se concentra en medir la diversidad observada y no pretende establecer una equivalencia directa entre la diversidad de estilos cerámicos y la diversidad cultural de las sociedades precoloniales.
+
+La distribución de materiales cerámicos también ha contribuido a comprender las relaciones entre las sociedades del Caribe. @Siegel1991 revisa investigaciones sobre la arqueología saladoide y examina cómo los patrones de distribución han sido utilizados para interpretar movimientos poblacionales e interacciones regionales. En su trabajo examina las semejanzas entre materiales encontrados en distintos lugares y cómo estos hallazgos pueden aportar información sobre conexiones históricas entre las comunidades precoloniales. Cabe destacar que estas interpretaciones requieren considerar otras evidencias arqueológicas, porque compartir características cerámicas no necesariamente significa que haya ocurrido una migración.
+
+Por otra parte, @Casale2024 estudian la producción y el intercambio cerámico entre Puerto Rico y La Española durante el periodo comprendido entre 350 y 1200 EC. Mediante el uso de análisis tecnológicos y petrográficos, los investigadores examinaron características relacionadas con la fabricación de los materiales y las posibles conexiones entre las sociedades. Este enfoque permite examinar semejanzas entre los objetos considerando tanto sus características visibles como sus procesos de manufactura. Además, la investigación demuestra la importancia de distinguir entre los estilos identificados y la información que ofrecen los análisis sobre manufactura e intercambio.
+
+@Kracht2026 estudian las relaciones entre comunidades mediante el análisis de 326 fragmentos cerámicos procedentes de 12 sitios arqueológicos de Puerto Rico y sus islas adyacentes. Los autores utilizaron fluorescencia de rayos X portátil para estudiar la composición de los materiales y evaluar posibles patrones de intercambio. Esta investigación permite reconocer la importancia de distinguir entre la composición química y la clasificación estilística de los materiales cerámicos, puesto que ambas características proporcionan información diferente sobre las sociedades precoloniales.
+
+La cronología es otro factor clave para comprender la diversidad cerámica de Puerto Rico. @RodriguezRamos2023 revisan las secuencias culturales mediante fechas radiocarbónicas y modelos bayesianos. Esta revisión nos brinda una interpretación más compleja de nuestra historia precolonial. Los investigadores destacan “the existence of profound cultural plurality” [@RodriguezRamos2023, p. 22], al explicar la diversidad de manifestaciones culturales documentadas en la isla. Durante la investigación se cuestiona la idea de que todos los estilos cerámicos aparecieron y desaparecieron siguiendo una sucesión completamente separada.
+
+Los resultados de @RodriguezRamos2023 también sugieren que diferentes estilos pudieron desarrollarse durante los mismos periodos. Esto puede representar un desafío si se realizan interpretaciones que utilizan cada estilo como indicador exclusivo de una etapa cultural. Además, un sitio arqueológico ocupado durante un periodo extenso podría presentar materiales correspondientes a diferentes momentos y sociedades. Por consiguiente, encontrar varios estilos en un mismo lugar no significa necesariamente que todos fueran utilizados al mismo tiempo, por lo que es fundamental considerar la información cronológica disponible.
+
+Al comparar estas investigaciones, se observa que existen diferentes perspectivas sobre la interpretación de los estilos cerámicos. Mientras @Siegel1991 examina la distribución de los materiales en relación con los movimientos poblacionales, @GutierrezRodriguez2009 cuestionan las limitaciones de las clasificaciones estilísticas rígidas. Por su parte, @RodriguezRamos2023 destacan la complejidad de las relaciones cronológicas, mientras que @Casale2024 y @Kracht2026 aportan otras perspectivas mediante el estudio de la producción, composición y circulación de los materiales cerámicos. Aunque sus enfoques son distintos, todos contribuyen a comprender la importancia de contextualizar los estilos cerámicos antes de interpretarlos.
+
+Otro aspecto que debe considerarse es que los sitios arqueológicos no necesariamente han sido excavados o documentados de la misma manera. Las diferencias en el tamaño de las muestras y los criterios de clasificación pueden influir en el número de estilos identificados. Por esta razón, una mayor diversidad de estilos documentados no significa necesariamente que un sitio haya tenido una mayor diversidad cultural que otro. Esta limitación demuestra la importancia de desarrollar comparaciones que reconozcan las condiciones bajo las cuales se recopilaron y clasificaron los materiales.
+
+Aunque estas investigaciones han contribuido significativamente a comprender la cerámica precolonial, la comparación del número de estilos diferentes documentados entre sitios arqueológicos no constituye el objetivo principal de los estudios consultados. A partir de este vacío, mi investigación busca realizar una comparación cuantitativa descriptiva de la diversidad de estilos cerámicos entre doce sitios arqueológicos de Puerto Rico. De esta manera, se pretende aportar una perspectiva complementaria a las investigaciones anteriores, identificando patrones de variación y reconociendo las limitaciones relacionadas con la clasificación, el tamaño de las muestras y la documentación de los materiales.
+
+## Revisión de literatura B
+
+El uso de métodos cuantitativos en la arqueología permite organizar, clasificar y comparar los materiales recuperados en diferentes contextos arqueológicos. Estas herramientas facilitan la identificación de patrones y diferencias mediante el análisis sistemático de los datos disponibles. Para esta investigación, el análisis cuantitativo descriptivo resulta apropiado, ya que el objetivo principal es comparar la diversidad de estilos cerámicos documentados entre sitios arqueológicos.
+
+Uno de los aspectos fundamentales para realizar comparaciones cuantitativas es contar con criterios de clasificación consistentes. @GutierrezRodriguez2009 destacan la importancia de reconsiderar las categorías estilísticas utilizadas para interpretar los materiales arqueológicos. Sus aportaciones permiten reconocer que la calidad y consistencia de las clasificaciones influyen directamente en los resultados de una comparación entre sitios.
+
+Por otra parte, @Kracht2026 utilizaron métodos cuantitativos para estudiar la composición de materiales cerámicos procedentes de doce sitios arqueológicos. Al describir la identificación estilística, los investigadores indican que obtuvieron clasificaciones para “about 73% of the sherds in the tested assemblage” [@Kracht2026, p. 157]. Este dato es importante para mi investigación, ya que demuestra que no todos los fragmentos analizados cuentan con una identificación estilística. Por consiguiente, los registros sin una clasificación definida representan una limitación que debe considerarse al medir la diversidad observada. De igual forma, la Tabla 2 de @Kracht2026 [p. 156] presenta los sitios estudiados y los estilos cerámicos asociados con estos. Esta información permite desarrollar una comparación del número de estilos diferentes documentados en cada lugar, aunque ese no haya sido el objetivo principal de los investigadores.
+
+La métrica principal utilizada en esta investigación es el número de estilos cerámicos diferentes documentados por sitio arqueológico. Esta medida permite identificar la variedad de categorías estilísticas presentes en los registros disponibles, independientemente de la frecuencia con la que aparece cada estilo. Por ejemplo, si en un sitio arqueológico se identifican cinco estilos diferentes y en otro solamente dos, el primero presenta una mayor diversidad estilística documentada. Sin embargo, esta diferencia no necesariamente significa que haya existido una mayor diversidad cultural, debido a que factores como el tamaño de las muestras, la duración de la ocupación y los procedimientos de clasificación pueden influir en los resultados.
+
+También es importante distinguir entre la ausencia de un estilo cerámico y la falta de información sobre su presencia. Por esta razón, los registros que no cuentan con una clasificación estilística definida no se contabilizan como estilos diferentes. Esta decisión permite evitar que la información desconocida sea interpretada como una categoría estilística adicional. Para complementar la medición de la diversidad de estilos cerámicos, se utilizaron estadísticas descriptivas como la media, la mediana, los valores mínimos y máximos y el rango. La media permite conocer el promedio de estilos documentados por sitio, mientras que la mediana identifica el valor central de la distribución. Por su parte, los valores mínimos y máximos permiten reconocer los extremos observados, y el rango expresa la diferencia entre ambos.
+
+Como medida complementaria, se calculó el número de estilos diferentes por cada diez registros con una clasificación estilística definida. Esta medida permite examinar si las diferencias entre los sitios se mantienen cuando se considera la cantidad de registros clasificados, aunque no elimina completamente los efectos del tamaño de las muestras. También se utilizó el coeficiente de correlación de Spearman para explorar la relación entre la cantidad de registros clasificados y el número de estilos diferentes documentados por sitio arqueológico. Estos procedimientos complementan el análisis descriptivo y permiten examinar la segunda hipótesis de investigación.
+
+También, se utilizaron representaciones gráficas para facilitar la comparación de los resultados. La gráfica de barras nos permite visualizar la cantidad de estilos diferentes documentados en cada sitio, mientras que la tabla comparativa permite examinar la cantidad de registros totales, los registros clasificados y la diversidad observada. Adicionalmente, se elaboró una gráfica circular para representar la proporción de registros clasificados y sin clasificar, cuyo código se conservará en el repositorio de la investigación. Otros estudios arqueológicos también han incorporado herramientas cuantitativas para examinar el registro material. Por ejemplo, @RodriguezRamos2023 utilizaron fechas radiocarbónicas y modelos bayesianos para revisar las secuencias culturales precoloniales de Puerto Rico. Aunque estos procedimientos difieren de los empleados en mi investigación, ejemplifican cómo el análisis cuantitativo puede contribuir a identificar patrones y reconsiderar interpretaciones arqueológicas anteriores.
+
+En sintesis, las herramientas seleccionadas son apropiadas para responder la pregunta de investigación, ya que permiten comparar sistemáticamente la diversidad de estilos cerámicos entre los sitios arqueológicos seleccionados. Su aplicación facilita la identificación de diferencias y patrones en los datos disponibles, sin establecer relaciones causales ni generalizaciones que excedan el alcance de la muestra estudiada.
+
+## Síntesis teórica e hipótesis
+
+A partir de la literatura revisada, se reconoce que los estilos cerámicos constituyen herramientas importantes para comprender las sociedades precoloniales de Puerto Rico. Sin embargo, su interpretación requiere considerar la complejidad de los procesos culturales, las relaciones cronológicas y los criterios utilizados para clasificar los materiales arqueológicos. Mientras la primera corriente de literatura permite comprender el significado y las limitaciones de las categorías estilísticas, la segunda proporciona las herramientas metodológicas necesarias para comparar sistemáticamente la diversidad de estilos cerámicos documentados entre sitios arqueológicos.
+
+La integración de ambas corrientes permite plantear que la diversidad observada puede variar entre los sitios arqueológicos y que dicha variación también puede estar relacionada con la cantidad de materiales disponibles para su análisis. Por esto, se espera identificar diferencias en el número de estilos cerámicos documentados entre los sitios seleccionados, considerando que una mayor cantidad de registros clasificados podría ofrecer mayores oportunidades para identificar estilos diferentes. Debido al carácter exploratorio y descriptivo de esta investigación, las hipótesis se presentan como expectativas que serán evaluadas mediante los datos disponibles, sin establecer relaciones causales.
+
+Basándose en la literatura revisada y el argumento teórico desarrollado, se proponen las siguientes hipótesis:
+
+- **$H_1$**: Se espera observar diferencias en la cantidad de estilos cerámicos documentados entre los doce sitios arqueológicos seleccionados de Puerto Rico.
+
+- **$H_2$**: A mayor cantidad de registros cerámicos con una clasificación estilística definida por sitio arqueológico, mayor será la diversidad de estilos cerámicos documentados.
+
+# Metodología
+
+Esta investigación se desarrolló mediante un enfoque cuantitativo descriptivo, con un diseño no experimental y de carácter exploratorio, basado en datos secundarios. El procedimiento metodológico se organizó en tres etapas: la recolección de datos, la operacionalización de las variables y la aplicación de herramientas cuantitativas para comparar la diversidad de estilos cerámicos entre los sitios arqueológicos seleccionados.
+
+## Recolección de datos
+
+La fuente principal de información fue el inventario suplementario *Inventory and Site Info*, publicado por @Kracht2026. Este archivo contiene 328 registros correspondientes a doce sitios arqueológicos, incluyendo información sobre la procedencia, las características de los materiales y sus clasificaciones estilísticas. La población de interés estuvo constituida por los sitios arqueológicos de Puerto Rico con evidencia de materiales cerámicos precoloniales. Se utilizó un muestreo no probabilístico e intencional, seleccionando los doce sitios incluidos en el inventario: Borinquén, Canas, Collores, Esperanza, Hacienda Grande, Llanos Tuna, Los Indios, Monserrate, Santa Elena, Santiago, Sardinero y Toita.
+
+La unidad de análisis fue el sitio arqueológico, mientras que los registros individuales de materiales cerámicos constituyeron las unidades de observación. Para calcular la diversidad de estilos cerámicos, se incluyeron los registros que contaban con una clasificación estilística definida. En cuanto a la calidad de los datos, se identificaron registros con información incompleta, clasificaciones ambiguas y denominaciones que no pudieron asignarse a un estilo principal mediante los criterios establecidos. Estos registros se conservaron en el conjunto de datos original, pero fueron excluidos del cálculo de la diversidad. Además, se reconocieron las limitaciones relacionadas con las diferencias en el tamaño de las muestras y los procedimientos de documentación arqueológica.
+
+## Operacionalización de variables
+
+La variable principal de esta investigación fue la diversidad de estilos cerámicos, definida como la cantidad de estilos diferentes documentados en cada sitio arqueológico. Para calcular esta medida, se contabilizó cada estilo una sola vez por sitio, independientemente de su frecuencia.
+
+| Variable | Medición | Fuente |
+|----------|----------|--------|
+| Diversidad de estilos cerámicos (dependiente) | Número de estilos cerámicos diferentes documentados por sitio. Variable cuantitativa discreta. | Inventario de @Kracht2026 |
+| Cantidad de registros clasificados (independiente) | Número de registros con una clasificación estilística definida por sitio. Variable cuantitativa discreta. | Inventario de @Kracht2026 |
+| Sitio arqueológico (agrupación) | Nombre del sitio de procedencia de los materiales. Variable cualitativa nominal. | Inventario de @Kracht2026 |
+| Estilo cerámico | Categoría estilística asignada a cada registro después de la normalización. Variable cualitativa nominal. | Inventario de @Kracht2026 |
+
+: Operacionalización de variables principales {#tbl-variables}
+
+## Modelos y herramientas utilizadas
+
+```{r}
+#| label: setup
+#| message: false
+#| warning: false
+
+# Si esto falla con error "there is no package called 'tidyverse'":
+#   ejecuten en la consola: install.packages("tidyverse")
+library(tidyverse)
+library(readxl)
+library(stringr)
+        
+datos <- read_excel("Inventory_and_Site_Info.xlsx")
+
+datos <- datos %>%
+  mutate(
+    Sitio = str_extract(
+      `Site and Prov:`,
+      "Canas|Monserrate|Toita|Borinquén|Los Indios|Santa Elena|Esperanza|Sardinero|Santiago|Llanos Tuna|Collores|Hacienda Grande"
+    )
+  )
+
+table(datos$Sitio, useNA = "ifany")
+
+datos <- datos %>%
+  mutate(
+    Estilo_preliminar = coalesce(
+      na_if(str_trim(`ECK assignment`), ""),
+      na_if(str_trim(`Style according to excavation (Rouse 1952) or YPM catalog notes`), "")
+    )
+  )
+
+table(datos$Estilo_preliminar, useNA = "ifany")
+
+datos <- datos %>%
+  mutate(
+    Estilo_principal = case_when(
+      str_detect(Estilo_preliminar,
+        regex(" or |\\?|^Mostly", ignore_case = TRUE)) ~ NA_character_,
+      str_detect(Estilo_preliminar, "^Chica") ~ "Chica",
+      str_detect(Estilo_preliminar, "^Capa") ~ "Capa",
+      str_detect(Estilo_preliminar, "^Cuevas") ~ "Cuevas",
+      str_detect(Estilo_preliminar, "^Esperanza") ~ "Esperanza",
+      str_detect(Estilo_preliminar, "^Hacienda Grande") ~ "Hacienda Grande",
+      str_detect(Estilo_preliminar, "^Monserrate") ~ "Monserrate",
+      str_detect(Estilo_preliminar, "^Ostiones") ~ "Ostiones",
+      str_detect(Estilo_preliminar, "^Santa Elena") ~ "Santa Elena",
+      str_detect(Estilo_preliminar, "^Boca Chica") ~ "Boca Chica",
+      TRUE ~ NA_character_
+    )
+  )
+
+table(datos$Estilo_principal, useNA = "ifany")
+
+tabla_sitios <- datos %>%
+  group_by(Sitio) %>%
+  summarise(
+    Registros = n(),
+    Clasificados = sum(!is.na(Estilo_principal)),
+    Diversidad = n_distinct(Estilo_principal, na.rm = TRUE),
+    Estilos_por_10 = if_else(
+      Clasificados > 0,
+      round(Diversidad / Clasificados * 10, 2),
+      NA_real_
+    ),
+    .groups = "drop"
+  ) %>%
+  arrange(desc(Estilos_por_10))
+
+print(tabla_sitios, n = 12)
+cor(
+  tabla_sitios$Clasificados,
+  tabla_sitios$Diversidad,
+  method = "spearman"
+)
+```
+
+Para realizar este análisis se utilizó el lenguaje de programación R mediante RStudio, junto con Quarto para la documentación y presentación de los resultados. También se usó `readxl` para importar los datos desde Excel, mientras que las librerías `dplyr`, `stringr` y `ggplot2`,  de `tidyverse, se usaron para organizar, transformar, resumir y visualizar la información. Se identificaron los sitios arqueológicos a partir de la columna de procedencia de los materiales y se combinaron las columnas de clasificación cerámica, dando prioridad a la asignación ECK.  Luego de esto, se normalizaron los nombres de los estilos principales y se excluyeron del cálculo de diversidad las clasificaciones ambiguas o no asignadas.
+
+Pasando al calculo de la diversidad de estilos cerámicos, se agruparon los registros por sitio  mediante la función `group_by()` y se contabilizaron los estilos diferentes usando la función `n_distinct()`, sin incluir los valores que no estaban. Además, se utilizaron estadísticas descriptivas, incluyendo la media, la mediana, los cuartiles, los valores mínimos y máximos y el rango. En adición, se elaboró una gráfica de barras para facilitar la comparación de la diversidad observada entre los sitios arqueológicos. Como análisis complementario, se calculó la cantidad de estilos cerámicos diferentes por cada diez registros con una clasificación estilística definida. Para sacar esta medida, se dividió el número de estilos diferentes entre la cantidad de registros clasificados por sitio y se multiplicó el resultado por diez. Este procedimiento permitió realizar una comparación adicional considerando las diferencias en el tamaño de las muestras, aunque no elimina sus efectos sobre la diversidad observada.
+
+Por último, para evaluar la segunda hipótesis de investigación, se usó el coeficiente de correlación de Spearman mediante la función `cor()`. Esta herramienta nos dio una base para examinar la dirección y la fuerza de la relación entre la cantidad de registros clasificados y la diversidad de estilos cerámicos documentados por sitio arqueológico. Debido al carácter exploratorio del estudio, no se realizaron pruebas de significancia estadística ni se establecieron relaciones causales entre las variables.
+
+# Resultados
+
+Cuando se llevó a cabo el análisis de los 328 registros cerámicos correspondientes a los doce sitios arqueológicos se pudieron identificar ocho categorías estilísticas diferentes. Del total de registros examinados, 247 (75.3 %) contaban con una clasificación estilística definida, mientras que 81 (24.7 %) no pudieron asignarse a un estilo principal acorde con los criterios utilizados. Los resultados muestran que la cantidad de estilos cerámicos diferentes documentados varían entre uno y cinco por sitio arqueológico. Hacienda Grande y Toita presentan la mayor diversidad observada, con cinco estilos cada uno, seguidos por Canas, Monserrate y Santiago, con cuatro estilos. Collores y Santa Elena presentan tres estilos, mientras que Llanos Tuna y Los Indios registran dos. Por último, Borinquén, Esperanza y Sardinero presentan la menor diversidad documentada, con un solo estilo cada uno.
+
+El promedio de estilos cerámicos diferentes documentados por sitio fue de 2.92, mientras que la mediana fue de tres estilos. El valor mínimo fue de uno y el máximo de cinco, lo que representa un rango de cuatro estilos. En la @tbl-diversidad se presenta la cantidad total de registros, los registros con una clasificación estilística definida, el número de estilos diferentes y la cantidad de estilos por cada diez registros clasificados. Los sitios se organizaron de mayor a menor según esta última medida.
+
+| Sitio arqueológico | Registros totales | Registros clasificados | Estilos diferentes | Estilos por cada 10 registros clasificados |
+|---|---:|---:|---:|---:|
+| Toita | 35 | 14 | 5 | 3.57 |
+| Santiago | 25 | 15 | 4 | 2.67 |
+| Canas | 28 | 17 | 4 | 2.35 |
+| Hacienda Grande | 24 | 23 | 5 | 2.17 |
+| Monserrate | 26 | 20 | 4 | 2.00 |
+| Collores | 25 | 17 | 3 | 1.76 |
+| Santa Elena | 39 | 17 | 3 | 1.76 |
+| Llanos Tuna | 24 | 24 | 2 | 0.83 |
+| Los Indios | 25 | 25 | 2 | 0.80 |
+| Borinquén | 25 | 23 | 1 | 0.43 |
+| Esperanza | 26 | 26 | 1 | 0.38 |
+| Sardinero | 26 | 26 | 1 | 0.38 |
+
+Comparación de la diversidad de estilos cerámicos y la cantidad de registros por sitio arqueológico. {#tbl-diversidad}
+
+Los resultados de esta comparación muestran cambios en el orden de los sitios arqueológicos. Aunque Toita y Hacienda Grande presentan cinco estilos diferentes cada uno, Toita ocupa la primera posición al considerar la cantidad de estilos por cada diez registros clasificados, con un valor de 3.57. Por otro lado, Hacienda Grande pasa a ocupar la cuarta posición, con un valor de 2.17. Santiago y Canas están en la segunda y tercera posición, respectivamente. Por el contrario, Esperanza y Sardinero presentan los valores más bajos, con 0.38 estilos por cada diez registros clasificados. Estos resultados muestran que algunas diferencias entre los sitios se mantienen, mientras que otras cambian al utilizar esta medida complementaria.
+
+Evaluación de las hipótesis:
+
+Los resultados que se obtuvieron respaldan la primera hipótesis ($H_1$), ya que se identificaron diferencias en la cantidad de estilos cerámicos documentados entre los doce sitios arqueológicos estudiados. En cuanto a la segunda hipótesis ($H_2$), el coeficiente de correlación de Spearman presentó un valor de -0.7406. Este resultado indica una relación negativa relativamente fuerte entre la cantidad de registros clasificados y la diversidad de estilos cerámicos documentados. Contrario a lo que se esperaba, los sitios con una mayor cantidad de registros clasificados tendieron a presentar menos estilos diferentes. Por consiguiente, la segunda hipótesis no recibió apoyo en los datos analizados. Cabe destacar que este resultado corresponde a un análisis exploratorio y descriptivo, por lo que no permite establecer relaciones causales ni determinar significancia estadística.
+
+Como se observa en la @fig-diversidad, Hacienda Grande y Toita presentan la mayor cantidad de estilos cerámicos diferentes documentados, mientras que Borinquén, Esperanza y Sardinero presentan los valores más bajos.
+
+```{r}
+#| label: fig-diversidad
+#| fig-cap: "Diversidad de estilos cerámicos por sitio arqueológico."
+#| message: false
+#| warning: false
+#| echo: false
+
+ggplot(tabla_sitios,
+       aes(x = reorder(Sitio, Diversidad),
+           y = Diversidad)) +
+  geom_col(fill = "steelblue") +
+  coord_flip() +
+  geom_text(aes(label = Diversidad), hjust = -0.3) +
+  scale_y_continuous(
+    breaks = 0:5,
+    limits = c(0, 6)
+  ) +
+  labs(
+    x = "Sitio arqueológico",
+    y = "Número de estilos diferentes"
+  ) +
+  theme_minimal()
+```
+```
+
+# Discusión
+
+Se encontró que existen diferencias en la diversidad de estilos cerámicos documentados entre los sitios arqueológicos de Puerto Rico. Aunque Hacienda Grande y Toita presentaron la mayor cantidad de estilos diferentes, la comparación que se hizo considerando la cantidad de registros clasificados produjo cambios en el orden de los sitios. Por esto es importante tomar en consideración las características de las muestras antes de interpretar las diferencias observadas. Uno de los hallazgos más interesantes fue que la segunda hipótesis no fue apoyada. Inicialmente se esperaba que los sitios con una mayor cantidad de registros clasificados presentaran una mayor diversidad de estilos cerámicos. Sin embargo, la correlación de Spearman mostró una relación negativa de -0.7406. Este resultado sugiere que la cantidad de registros clasificados no es suficiente por sí sola para explicar la diversidad observada. Por ejemplo, Toita presentó cinco estilos diferentes entre catorce registros clasificados, mientras que Esperanza presentó un solo estilo entre veintiséis registros clasificados.
+
+Estos resultados pueden interpretarse a partir de los planteamientos de @GutierrezRodriguez2009 sobre la categoría de estilo. Los criterios utilizados para identificar y clasificar los materiales cerámicos influyen en las comparaciones que podemos realizar entre sitios arqueológicos. En esta investigación, el 24.7 % de los registros no pudo asignarse a un estilo principal. Esta limitación es importante porque la diversidad documentada podría cambiar si se lograra identificar estilísticamente una mayor cantidad de materiales. Otra posible explicación de las diferencias observadas se relaciona con la duración de las ocupaciones de los sitios arqueológicos. Las aportaciones de @RodriguezRamos2023 nos ayudan a reconocer la complejidad de las secuencias cronológicas y la coexistencia de diferentes estilos cerámicos en Puerto Rico. Un sitio ocupado durante un periodo más extenso pudo haber acumulado una mayor variedad de estilos correspondientes a distintos momentos históricos. Sin embargo, esta posibilidad no pudo evaluarse directamente con los datos utilizados en esta investigación.
+
+También es necesario reconocer las limitaciones de la medida de estilos por cada diez registros clasificados. Aunque esta herramienta permitió realizar una comparación adicional entre los sitios, no elimina completamente los efectos del tamaño de las muestras. Además, la correlación que se obtuvo tiene un carácter exploratorio y no permite establecer relaciones causales ni determinar significancia estadística. En resumen, los hallazgos demuestran la importancia de hacer la distinción entre la diversidad de estilos cerámicos documentados y la diversidad cultural que pudo existir. Las diferencias identificadas deben interpretarse considerando los criterios de clasificación, la disponibilidad de los materiales y los posibles contextos cronológicos de cada sitio. Para futuras investigaciones sería pertinente incorporar información sobre la duración de las ocupaciones y utilizar métodos que permitan comparar la diversidad entre muestras de diferentes tamaños.
+
+
+# Conclusiones
+
+A través de esta investigación se logró identificar y comparar la diversidad de estilos cerámicos documentados entre doce sitios arqueológicos de Puerto Rico. Los resultados nos ayudaron a reconocer diferencias entre los sitios y demostrar que una mayor cantidad de registros clasificados no necesariamente quiere decir que hay una mayor diversidad de estilos cerámicos. Aunque la primera hipótesis recibió apoyo, los resultados de la segunda fueron contrarios a lo esperado. Una de las principales aportaciones de esta investigación fue incorporar la cantidad de registros clasificados como un elemento adicional para comparar la diversidad observada. Desde una perspectiva teórica, los planteamientos de @GutierrezRodriguez2009 permitieron reconocer la importancia de los criterios de clasificación y cómo estos pueden influir en nuestra interpretación del registro arqueológico. 
+
+Entre las principales limitaciones de esta investigación se encuentran las diferencias en el tamaño de las muestras, la existencia de registros sin una clasificación estilística definida y la falta de información sobre la duración de las ocupaciones de los sitios. Para futuras investigaciones sería pertinente incorporar información cronológica más detallada y utilizar métodos que permitan comparar la diversidad entre muestras de diferentes tamaños de manera más rigurosa. Para terminar, esta investigación nos permite reconocer la utilidad de las herramientas cuantitativas para estudiar registros arqueológicos. No obstante, su aplicación debe estar acompañada de una reflexión crítica sobre las categorías utilizadas y las limitaciones de los datos disponibles. De esta manera, podemos desarrollar interpretaciones más cuidadosas sobre la diversidad de los materiales cerámicos y contribuir a una mejor comprensión de las sociedades precoloniales de Puerto Rico.
+
+# Declaración de uso de MEL {.unnumbered}
+
+Utilicé ChatGPT (diciembre de 2026) para ayuda con el código de los gráficas y en algunas partes de la explicación y limpieza de los resultados. Además puse mi revisión de literatura pasada para ver si cumplia con los criterios y usarla en el artículo. 
+
+# Referencias {.unnumbered}
+
+::: {#refs}
+:::
+
+
